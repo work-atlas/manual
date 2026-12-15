@@ -1,37 +1,37 @@
 # Table of contents
 
-* [Welcome to WorkAtlas](README.md)
+* [WorkAtlas](README.md)
 
 ## Getting started
 
-* [Create your organization](getting-started/create-your-organization.md)
 * [Sign in](getting-started/sign-in.md)
+* [Create your organization](getting-started/create-your-organization.md)
 * [Find your way around](getting-started/find-your-way-around.md)
 
 ## Concepts
 
 * [How WorkAtlas works](concepts/how-workatlas-works.md)
-* [Fields of work](concepts/fields-of-work.md)
 * [Roles and permissions](concepts/roles-and-permissions.md)
+* [Fields of work](concepts/fields-of-work.md)
 
-## Everyday work
+## Guides
 
-* [Map and areas](guides/map-and-areas.md)
-* [Assets and meters](guides/assets-and-meters.md)
 * [Work orders](guides/work-orders.md)
 * [Schedules](guides/schedules.md)
 * [Workers](guides/workers.md)
 * [Materials](guides/materials.md)
-* [Seasons and crops](guides/seasons-and-crops.md)
+* [Assets and meters](guides/assets-and-meters.md)
+* [Map and areas](guides/map-and-areas.md)
 * [Reports](guides/reports.md)
+* [Seasons and crops](guides/seasons-and-crops.md)
 
 ## Administration
 
-* [Organization settings](administration/organization-settings.md)
 * [Users](administration/users.md)
+* [Organization settings](administration/organization-settings.md)
 * [Dictionaries](administration/dictionaries.md)
 
 ## Help
 
-* [FAQ and troubleshooting](help/faq.md)
+* [FAQ](help/faq.md)
 * [Glossary](help/glossary.md)

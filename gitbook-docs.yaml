@@ -1,0 +1,38 @@
+
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: WorkAtlas Documentation
+
+  structure:
+    - type: section
+      key: documentation
+      title: Documentation
+      path: documentation
+      default: true
+      children:
+        - type: space
+          key: english
+          title: English
+          path: en
+          default: true
+          content:
+            directory: ./en
+            language: en
+
+        - type: space
+          key: spanish
+          title: Español
+          path: es
+          content:
+            directory: ./es
+            language: es
+
+        - type: space
+          key: ukrainian
+          title: Українська
+          path: uk
+          content:
+            directory: ./uk
+            language: uk
+
